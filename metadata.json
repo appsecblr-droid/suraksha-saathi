@@ -1,0 +1,6 @@
+{
+  "name": "Suraksha Saathi",
+  "description": "An interactive, voice-first financial inclusion and insurance awareness platform helping rural citizens, senior citizens, and low-income families in India learn about government schemes, check eligibility, take quizzes, and detect financial scams.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
